@@ -96,14 +96,6 @@ export default function Hero() {
               <Linkedin size={18} />
               <span>LinkedIn</span>
             </a>
-            <a
-              href={`mailto:${profile.email}`}
-              aria-label="Email Yash Thubokar"
-              className="social-pill"
-            >
-              <Mail size={18} />
-              <span>Email</span>
-            </a>
           </div>
         </div>
 

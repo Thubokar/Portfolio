@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, ArrowUp } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import { navLinks, profile } from '../data/portfolioData';
 
 export default function Footer() {
@@ -46,11 +46,6 @@ export default function Footer() {
               <Mail size={18} />
             </a>
           </div>
-
-          <a href="#home" className="footer-top-btn" aria-label="Scroll back to top">
-            <ArrowUp size={16} />
-            Top
-          </a>
         </div>
       </div>
     </footer>

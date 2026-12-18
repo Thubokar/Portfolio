@@ -23,8 +23,7 @@ export default function Navbar({ theme, toggleTheme }) {
             <Terminal size={18} />
           </span>
           <span className="font-display brand-text">
-            {profile.shortName}
-            <span className="brand-dot">.dev</span>
+            Yash<span className="brand-dot">.</span>
           </span>
         </a>
 

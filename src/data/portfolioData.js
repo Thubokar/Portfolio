@@ -54,10 +54,12 @@ export const about = {
     },
   ],
   interests: [
-    'Spring Boot & REST APIs',
-    'Spring Data JPA & Hibernate',
-    'MVC & Layered Architecture',
-    'Relational Databases (MySQL & Supabase)',
+    'Java Backend Development',
+    'Java Full Stack Development',
+    'Spring Boot & Microservices',
+    'RESTful API Design',
+    'Software Development Engineer (SDE-1)',
+    'Database Design & SQL Optimization',
   ],
 };
 
@@ -219,7 +221,7 @@ export const timeline = [
       'Spring Data JPA and Hibernate',
       'MySQL',
       'Servlets and JSP',
-      'HTML and CSS',
+      'HTML, CSS & JavaScript',
       'CRUD operations',
       'MVC and layered architecture',
     ],
@@ -234,6 +236,7 @@ export const timeline = [
       'JSP',
       'HTML',
       'CSS',
+      'JavaScript',
     ],
     githubUrl: 'https://github.com/Thubokar/Kiran-academy-tasks',
   },

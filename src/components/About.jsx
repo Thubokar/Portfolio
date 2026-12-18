@@ -9,7 +9,7 @@ export default function About() {
           <span className="section-eyebrow">
             <User size={14} /> About Me
           </span>
-          <h2 className="section-title">Engineering reliable systems from the inside out</h2>
+          <h2 className="section-title">Computer Science Graduate &amp; Java Backend Developer</h2>
         </div>
 
         <div className="about-grid">
